@@ -1,0 +1,7 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import PageIntro from "@/components/PageIntro";
+export const metadata: Metadata = { title: "About Retar", description: "Get to know Rehoboth Edutech and Research and our growing learning community." };
+export default function AboutPage() {
+  return <><PageIntro eyebrow="Rehoboth Edutech & Research" title="Connecting education to possibility."><p>Retar brings education, technology, and research together to support learners and communities in Nigeria and beyond.</p></PageIntro><section className="section-space"><div className="site-container grid gap-12 lg:grid-cols-2"><div><h2>A growing learning community.</h2><p className="section-copy mt-5">With 300+ active learners and 30+ trainings, Retar is building a space for people to develop their skills and prepare for new opportunities.</p><p className="section-copy mt-4">This website brings our learning focus, CV tools, grant preparation resources, and upcoming community channels together in one place.</p><Link href="/explore" className="button button-brown mt-7">Explore Retar →</Link></div><div className="info-panel"><h3>What guides us</h3><ul className="check-list"><li>Make learning approachable and practical.</li><li>Help people communicate their skills and experience.</li><li>Connect learners with resources for their next step.</li><li>Build a community that keeps learning together.</li></ul></div></div></section></>;
+}
