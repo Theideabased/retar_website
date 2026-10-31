@@ -10,3 +10,5 @@ Documented from the existing website; no rebrand introduced.
 - Direction: comfortable spacing, strong editorial headings, simple bordered resource cards.
 - Motion: quiet; no content hidden behind entry animations. Respect reduced motion.
 - Use only confirmed Retar metrics: 300+ active learners and 30+ trainings.
+
+- Official logo: `public/retar-logo.jpeg`, supplied by the owner. Preserve its full square artwork and black background; use in the header, footer, and site icon.

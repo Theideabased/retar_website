@@ -10,6 +10,10 @@ export const metadata: Metadata = {
   },
   description:
     "RETAR is a non-governmental organisation driving equitable education, technology access, and evidence-based research across underserved communities.",
+  icons: {
+    icon: { url: "/retar-logo.jpeg", type: "image/jpeg" },
+    apple: "/retar-logo.jpeg",
+  },
   keywords: ["education", "technology", "research", "NGO", "RETAR", "Rehoboth"],
 };
 
